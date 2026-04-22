@@ -1,2 +1,16 @@
-# phone-price-predictor
-End-to-end Machine Learning project with data preprocessing, model building, and a Streamlit web app to predict smartphone price category based on device specifications.
+# 📱 Phone Price Predictor
+
+This project predicts smartphone price category using Machine Learning.
+
+## Features
+- Input: RAM, Battery, Company
+- Output: Price prediction
+
+## Tech Stack
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+
+## Run
+python -m streamlit run app.py
